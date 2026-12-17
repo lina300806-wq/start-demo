@@ -1,3 +1,3 @@
 # start-demo
 This is my first Git Repository
-Autheor- Anita Pa
+Autheor- Anita Pal
